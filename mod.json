@@ -1,0 +1,18 @@
+
+{
+    "geode": "v1.9.1",
+    "gd": {
+        "win": "2.208",
+        "android": "2.208"
+    },
+    "id": "kaiz.kfvantamenu",
+    "name": "KFVantaMenu",
+    "version": "v1.0.0",
+    "developer": "Kaiz",
+    "description": "KF Vanta Menu by Kaiz",
+    "tags": [
+        "interface",
+        "customization",
+        "utility"
+    ]
+}
